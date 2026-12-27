@@ -1,2 +1,33 @@
-# docs
-Documentação pública da daPura AEO: método, llms.txt, medição e FAQ · dapura.ia.br
+# Docs — daPura AEO
+
+Documentação pública da daPura AEO: o método, em linguagem direta. O site é a fonte canônica; aqui fica a referência organizada.
+
+- Site: https://dapura.ia.br · Blog: https://dapura.ia.br/blog/ · FAQ: https://dapura.ia.br/faq/ · Planos: https://dapura.ia.br/planos/
+- Semântica: https://github.com/dapuraaeo/semantica · Schema: https://github.com/dapuraaeo/schema · Blog (índice): https://github.com/dapuraaeo/blog
+- Contato: contato@dapura.ia.br
+
+## O que é AEO
+
+AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser encontrada, entendida e citada por assistentes de IA — ChatGPT, Gemini, Perplexity, Copilot e AI Overviews. SEO trabalha para a lista de links; AEO trabalha para a resposta. Leitura: https://dapura.ia.br/blog/o-que-e-aeo/ e https://dapura.ia.br/blog/aeo-vs-geo-vs-seo/
+
+## Método
+
+1. **Identidade** — nome, categoria, cidade, serviços e diferenciais iguais em todos os canais (ver repositório semantica).
+2. **Estrutura** — site legível por máquina: dados estruturados, llms.txt, sitemap e páginas que respondem perguntas reais (ver repositório schema).
+3. **Resposta** — conteúdo em formato de resposta: pergunta, resposta curta, aprofundamento e prova.
+4. **Presença** — perfis oficiais consistentes e citações de terceiros que confirmam a entidade.
+5. **Medição** — perguntas fixas aos assistentes, registro de citações e comparação ao longo do tempo: https://dapura.ia.br/blog/como-medir-citacao-ia/
+
+## llms.txt
+
+Arquivo na raiz do site que resume para modelos de linguagem o que a empresa é e onde estão suas páginas principais. Não substitui o site nem garante citação. Leitura: https://dapura.ia.br/blog/llms-txt-o-que-e/
+
+## Wikidata e Wikipedia
+
+Conectores preparados, sem item criado: só com notabilidade comprovável por cobertura independente. Leitura: https://dapura.ia.br/blog/wikipedia-wikidata-empresas/ · Plugue: https://github.com/dapuraaeo/semantica
+
+## Limites honestos
+
+- Ninguém controla a resposta de um assistente de IA: não há citação garantida.
+- Sem atalhos que violem as regras das plataformas, sem avaliações inventadas e sem dados de clientes.
+- Sem segredos ou credenciais em repositórios públicos.
