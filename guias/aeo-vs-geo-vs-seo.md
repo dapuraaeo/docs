@@ -8,4 +8,4 @@
 
 Os três se complementam: base técnica e conteúdo útil servem a todos; AEO adiciona entidade consistente, estrutura legível por máquina, conteúdo em formato de resposta e medição de citações.
 
-Artigo: https://dapura.ia.br/blog/aeo-vs-geo-vs-seo/ · Método: ../metodo-aeo.md
+Artigo: https://dapura.ia.br/aeo/geo-e-seo-para-ia/ · Método: ../metodo-aeo.md

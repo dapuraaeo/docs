@@ -2,13 +2,13 @@
 
 Documentação pública da daPura AEO: o método, em linguagem direta. O site é a fonte canônica; aqui fica a referência organizada.
 
-- Site: https://dapura.ia.br · Blog: https://dapura.ia.br/blog/ · FAQ: https://dapura.ia.br/faq/ · Planos: https://dapura.ia.br/planos/
+- Site: https://dapura.ia.br · Blog: https://dapura.ia.br/blog/ · FAQ: https://dapura.ia.br/faq/ · Planos: https://dapura.ia.br/aeo/precos/
 - Semântica: https://github.com/dapuraaeo/semantica · Schema: https://github.com/dapuraaeo/schema · Blog (índice): https://github.com/dapuraaeo/blog
 - Contato: contato@dapura.ia.br
 
 ## O que é AEO
 
-AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser encontrada, entendida e citada por assistentes de IA — ChatGPT, Gemini, Perplexity, Copilot e AI Overviews. SEO trabalha para a lista de links; AEO trabalha para a resposta. Leitura: https://dapura.ia.br/blog/o-que-e-aeo/ e https://dapura.ia.br/blog/aeo-vs-geo-vs-seo/
+AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser encontrada, entendida e citada por assistentes de IA — ChatGPT, Gemini, Perplexity, Copilot e AI Overviews. SEO trabalha para a lista de links; AEO trabalha para a resposta. Leitura: https://dapura.ia.br/aeo/o-que-e-aeo/ e https://dapura.ia.br/aeo/geo-e-seo-para-ia/
 
 ## Método
 
@@ -16,15 +16,15 @@ AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser enc
 2. **Estrutura** — site legível por máquina: dados estruturados, llms.txt, sitemap e páginas que respondem perguntas reais (ver repositório schema).
 3. **Resposta** — conteúdo em formato de resposta: pergunta, resposta curta, aprofundamento e prova.
 4. **Presença** — perfis oficiais consistentes e citações de terceiros que confirmam a entidade.
-5. **Medição** — perguntas fixas aos assistentes, registro de citações e comparação ao longo do tempo: https://dapura.ia.br/blog/como-medir-citacao-ia/
+5. **Medição** — perguntas fixas aos assistentes, registro de citações e comparação ao longo do tempo: https://github.com/dapuraaeo/monitoring
 
 ## llms.txt
 
-Arquivo na raiz do site que resume para modelos de linguagem o que a empresa é e onde estão suas páginas principais. Não substitui o site nem garante citação. Leitura: https://dapura.ia.br/blog/llms-txt-o-que-e/
+Arquivo na raiz do site que resume para modelos de linguagem o que a empresa é e onde estão suas páginas principais. Não substitui o site nem garante citação. Leitura: https://dapura.ia.br/llms.txt
 
 ## Wikidata e Wikipedia
 
-Conectores preparados, sem item criado: só com notabilidade comprovável por cobertura independente. Leitura: https://dapura.ia.br/blog/wikipedia-wikidata-empresas/ · Plugue: https://github.com/dapuraaeo/semantica
+Conectores preparados, sem item criado: só com notabilidade comprovável por cobertura independente. Leitura: https://dapura.ia.br/aeo/entidade-e-wikidata/ · Plugue: https://github.com/dapuraaeo/semantica
 
 ## Limites honestos
 

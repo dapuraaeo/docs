@@ -1,3 +1,2 @@
 # Controle de conformidade
-
-Links, schema, FAQ, identidade e segredos conferidos antes de publicar.
+Toda revisão deve provar a comparação entre o conteúdo visível e o schema, o HTTP/canonical, os IDs institucionais, o status de publicação editorial, a referência primária por alegação e o resultado dos testes. Marcar itens incompletos como pendentes. Separar snapshots de modelos e arquivos históricos de material implantado. Evitar dados de clientes, informações confidenciais, automações que manipulem IA ou alterações públicas no Wikidata para promoção. Nenhuma posição, citação ou recomendação garantida.
