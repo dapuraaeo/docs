@@ -18,4 +18,4 @@ Perfis oficiais consistentes e citações de terceiros que confirmam a entidade.
 Perguntas fixas aos assistentes, registro datado e comparação: https://github.com/dapuraaeo/monitoring
 
 ## Limites
-Sem citação garantida, sem avaliações inventadas, sem violar regras das plataformas e sem segredos em repositórios públicos. Site: https://dapura.ia.br · FAQ: https://dapura.ia.br/faq/ · Planos: https://dapura.ia.br/planos/
+Sem citação garantida, sem avaliações inventadas, sem violar regras das plataformas e sem segredos em repositórios públicos. Site: https://dapura.ia.br · FAQ: https://dapura.ia.br/faq/ · Planos: https://dapura.ia.br/aeo/precos/

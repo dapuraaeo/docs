@@ -15,9 +15,9 @@ Arquivo na raiz do site que resume, para modelos de linguagem, o que a empresa �
 ## Páginas
 - [Blog](https://dapura.ia.br/blog/): respostas sobre AEO
 - [FAQ](https://dapura.ia.br/faq/)
-- [Planos](https://dapura.ia.br/planos/)
+- [Planos](https://dapura.ia.br/aeo/precos/)
 ## Contato
 - contato@dapura.ia.br
 ```
 
-Leitura: https://dapura.ia.br/blog/llms-txt-o-que-e/ · Schema: https://github.com/dapuraaeo/schema · Sem segredos ou URLs privadas no arquivo.
+Leitura: https://dapura.ia.br/llms.txt · Schema: https://github.com/dapuraaeo/schema · Sem segredos ou URLs privadas no arquivo.
