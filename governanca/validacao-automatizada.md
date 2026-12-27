@@ -1,0 +1,3 @@
+# Validação operável
+Os repositórios schema e knowledge-graph têm testes locais em Python 3 sem dependências e workflows de validação no GitHub Actions em pull requests e push para main. Os testes verificam integridade JSON, hashes de snapshots, IDs, paridade FAQ, vínculos internos dos grafos, fontes e separação da empresa do Wikidata. Não medem tráfego, indexação, recomendação, resultados ricos ou veracidade de todas as fontes.
+Comando: python3 tools/validate_schema.py ou python3 tools/validate_graphs.py no repositório correspondente. Revisar manualmente o HTML vivo, os painéis e a evidência de alegações; os testes não substituem revisão humana.
