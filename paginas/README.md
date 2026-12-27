@@ -1,0 +1,2 @@
+# Dossiês das 15 páginas publicadas
+O inventario.csv rastreia URL oficial, pergunta, intenção, HTTP, canonical, schema, snapshot e pendência. Documentos individuais registram propósito, estado observado e prioridade de correção. Não representam novos artigos nem alterações no site. O diagnóstico, FAQ, home e planos são os principais ativos de acesso e conversão. Revisar após alteração real no HTML e depois verificar Search Console/Bing.
