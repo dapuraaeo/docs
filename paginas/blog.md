@@ -9,4 +9,7 @@
 - Próxima ação: Estado publicado distinto de pauta. Cada artigo com URL própria e fonte.
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
-Revisão: 27/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+
+## Biblioteca verificada
+16 páginas-pilar substantivas, cada uma com 3 FAQs e fontes declaradas. Índice: https://github.com/dapuraaeo/blog/blob/main/pilares/README.md. Não confundir as 16 páginas com os 1.000 conteúdos planejados.
