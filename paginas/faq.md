@@ -9,4 +9,7 @@
 - Próxima ação: 101 perguntas no HTML e JSON-LD; rever as respostas e fontes nas mudanças.
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
-Revisão: 27/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+
+## Verificação de 28/12
+101 perguntas no FAQ visível e no JSON-LD; perguntas e respostas substantivas correspondentes; normalizados espaços, proteção do endereço de e-mail na origem e uma frase adicional de navegação no HTML de preços; nenhum link local com âncora ausente. 48 FAQs locais adicionais nos pilares.

@@ -31,3 +31,6 @@ Conectores preparados, sem item criado: só com notabilidade comprovável por co
 - Ninguém controla a resposta de um assistente de IA: não há citação garantida.
 - Sem atalhos que violem as regras das plataformas, sem avaliações inventadas e sem dados de clientes.
 - Sem segredos ou credenciais em repositórios públicos.
+
+## Site e biblioteca (28/12/2026)
+[32 dossiês das páginas publicadas](paginas/README.md) · [16 pilares e suas relações](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md) · [Observatório](https://dapura.ia.br/observatorio/) · [Snapshots JSON-LD](https://github.com/dapuraaeo/schema/tree/main/snapshots). Resultados e indexação não são presumidos.

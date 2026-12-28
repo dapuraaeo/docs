@@ -9,4 +9,4 @@
 - Próxima ação: Preço e periodicidade visível, escopo e limites. Revisar especificação de preço schema sem publicar divergência.
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
-Revisão: 27/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
