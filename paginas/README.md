@@ -6,3 +6,6 @@ Captura de 28/12/2026: 16 rotas gerais (incluindo Observatório) e 16 pilares. [
 
 ## Pós-harmonização, 29/12/2026
 32 rotas verificadas; 16 Service idênticos; 16 páginas-pilar preservadas; 101 perguntas do FAQ central conferidas. [Oferta e projeções](oferta-publicada.md).
+
+## Revisão de privacidade e termos, 29/12/2026
+As duas páginas legais foram reconferidas: canonical próprio, um H1 cada, cinco blocos de perguntas em [privacidade](privacidade.md) e quatro em [termos de uso](termos-de-uso.md). Os respectivos snapshots foram atualizados conforme a marcação WebPage publicada; não implicam certificação de segurança, conformidade integral ou resultado de indexação.
