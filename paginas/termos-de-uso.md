@@ -1,7 +1,7 @@
 # Dossiê — Quais os termos de uso?
 - URL canônica observada: https://dapura.ia.br/termos-de-uso/
 - Intenção: legal
-- Estado: HTTP 200, 1 H1, 2 blocos details.
+- Estado: HTTP 200, 1 H1, 4 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
 - Schema observado: BreadcrumbList, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/termos-de-uso.json
@@ -13,3 +13,6 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Revisão de 29/12/2026
 [Oferta pública: entregas, finalidades, resultados esperados e condições de início](oferta-publicada.md). O conteúdo comercial e a marcação observada foram reconferidos; não presumir posicionamento nem resultado garantido.
+ 
+## Revisão pública de segurança e transparência em 29/12/2026
+A página canônica atualizada esclarece contratação, propriedade intelectual, acesso autorizado e revogável, confidencialidade, liberdade de concorrência lícita, revisão e encerramento, responsabilidades, direitos legais do consumidor quando aplicáveis e limites da eleição de foro. Os termos públicos não alteram unilateralmente contratos já firmados. [Termos oficiais](https://dapura.ia.br/termos-de-uso/).
