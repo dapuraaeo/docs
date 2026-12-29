@@ -13,3 +13,6 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Verificação de 28/12
 101 perguntas no FAQ visível e no JSON-LD; perguntas e respostas substantivas correspondentes; normalizados espaços, proteção do endereço de e-mail na origem e uma frase adicional de navegação no HTML de preços; nenhum link local com âncora ausente. 48 FAQs locais adicionais nos pilares.
+
+## Revisão de 29/12/2026
+[Oferta pública: entregas, finalidades, resultados esperados e condições de início](oferta-publicada.md). O conteúdo comercial e a marcação observada foram reconferidos; não presumir posicionamento nem resultado garantido.

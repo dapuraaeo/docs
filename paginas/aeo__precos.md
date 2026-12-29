@@ -10,3 +10,6 @@
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
 Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+
+## Revisão de 29/12/2026
+[Oferta pública: entregas, finalidades, resultados esperados e condições de início](oferta-publicada.md). O conteúdo comercial e a marcação observada foram reconferidos; não presumir posicionamento nem resultado garantido.

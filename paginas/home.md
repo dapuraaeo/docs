@@ -10,3 +10,9 @@
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
 Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+
+## Revisão de 29/12/2026
+[Oferta pública: entregas, finalidades, resultados esperados e condições de início](oferta-publicada.md). O conteúdo comercial e a marcação observada foram reconferidos; não presumir posicionamento nem resultado garantido.
+
+## Navegação fixa — evidência visual e funcional
+No navegador desktop (viewport 1363 × 936), header#topo com position: sticky, top: 0px, altura de 90 px; após rolagem de 2.808 px permaneceu em y=0. Isto é uma característica de UX, não um fator direto comprovado de ranqueamento AEO. Verificação de comportamento móvel e de foco/âncoras em dispositivos reais é separada.
