@@ -16,3 +16,6 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Navegação fixa — evidência visual e funcional
 No navegador desktop (viewport 1363 × 936), header#topo com position: sticky, top: 0px, altura de 90 px; após rolagem de 2.808 px permaneceu em y=0. Isto é uma característica de UX, não um fator direto comprovado de ranqueamento AEO. Verificação de comportamento móvel e de foco/âncoras em dispositivos reais é separada.
+
+## Projeções e condição comercial — segunda verificação 29/12/2026
+Confirmada nova ressalva expressa: 312/624/1.248 conteúdos representam projeção condicionada a 52 entregas mensais em Autoridade/Completo e continuidade em 6/12/24 meses; não resultados comprovados. Data geral de atualização ao final da seção método exibida como 29/12/2026.

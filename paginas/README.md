@@ -3,3 +3,6 @@ Captura de 28/12/2026: 16 rotas gerais (incluindo Observatório) e 16 pilares. [
 
 ## Revisão de 29/12/2026
 32 rotas reconferidas (HTTP 200, canonical declarado próprio, um H1). [Oferta pública atualizada](oferta-publicada.md) com as quatro frentes, condições e objetivos; [dossiê da home](home.md) documenta o cabeçalho fixo. Os snapshots preservam o JSON-LD observado.
+
+## Pós-harmonização, 29/12/2026
+32 rotas verificadas; 16 Service idênticos; 16 páginas-pilar preservadas; 101 perguntas do FAQ central conferidas. [Oferta e projeções](oferta-publicada.md).
