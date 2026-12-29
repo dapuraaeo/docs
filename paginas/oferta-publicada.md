@@ -25,3 +25,6 @@ O site declara implantação de R$ 4.900 à vista e primeiro pagamento como crit
 
 ## Consistência verificável
 Os atributos estão no conteúdo visível da home, sistema e preços. O FAQ central conserva 101 perguntas, com alterações sobre prazo e custo espelhadas no FAQPage. O nó Service canônico da home/serviço/preços espelha as condições e atributos. [Snapshots e divergências observadas nas rotas secundárias](https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md).
+
+## Segunda verificação em 29/12/2026
+A harmonização dos 16 nós Service foi confirmada (incluindo as 12 rotas anteriormente divergentes). As três ofertas mensais possuem componentes de preço separados: implantação R$ 4.900 e mensalidade na respectiva periodicidade; os preços permanecem inalterados. O conteúdo da home distingue o marco de pagamento de adesão do início técnico e declara que projeções de 312, 624 e 1.248 conteúdos em 6, 12 e 24 meses pressupõem Autoridade ou Completo, 52 conteúdos mensais e continuidade. Não são resultados comprovados. A especificação do Essencial ainda contém a expressão textual “adicional à mensalidade” apesar de não ter mensalidade; ver [registro de consistência](https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md).
