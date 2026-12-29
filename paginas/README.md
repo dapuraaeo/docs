@@ -1,2 +1,5 @@
 # Dossiês das 32 páginas publicadas
 Captura de 28/12/2026: 16 rotas gerais (incluindo Observatório) e 16 pilares. [Inventário](inventario.csv) registra URL, intenção, HTTP, canonical declarado, H1, FAQ, tipos Schema, snapshot e estado de indexação. [Biblioteca temática](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Site é canônico; este acervo não implanta páginas.
+
+## Revisão de 29/12/2026
+32 rotas reconferidas (HTTP 200, canonical declarado próprio, um H1). [Oferta pública atualizada](oferta-publicada.md) com as quatro frentes, condições e objetivos; [dossiê da home](home.md) documenta o cabeçalho fixo. Os snapshots preservam o JSON-LD observado.

@@ -34,3 +34,6 @@ Conectores preparados, sem item criado: só com notabilidade comprovável por co
 
 ## Site e biblioteca (28/12/2026)
 [32 dossiês das páginas publicadas](paginas/README.md) · [16 pilares e suas relações](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md) · [Observatório](https://dapura.ia.br/observatorio/) · [Snapshots JSON-LD](https://github.com/dapuraaeo/schema/tree/main/snapshots). Resultados e indexação não são presumidos.
+
+## Oferta e navegação atualizadas (29/12/2026)
+[Entregas, finalidades e resultados esperados](paginas/oferta-publicada.md) · [Navegação verificada](paginas/home.md) · [Consistência do Service](https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md).

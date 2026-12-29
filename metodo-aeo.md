@@ -1,6 +1,6 @@
 # Método AEO da daPura
 
-Answer Engine Optimization em cinco frentes, na ordem em que uma IA aprende a confiar numa empresa.
+Answer Engine Optimization em cinco componentes metodológicos. Estes componentes não são frentes comerciais: a oferta integra exatamente quatro frentes (Implementação, Monitoramento, Alimentação de conteúdo e Roteiros sociais), conforme [registro da oferta pública](paginas/oferta-publicada.md).
 
 ## 1. Identidade
 Nome, categoria, cidade, serviços e diferenciais idênticos em site, perfis e cadastros. Fonte de verdade: https://github.com/dapuraaeo/semantica
