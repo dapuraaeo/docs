@@ -19,3 +19,6 @@ No navegador desktop (viewport 1363 × 936), header#topo com position: sticky, t
 
 ## Projeções e condição comercial — segunda verificação 29/12/2026
 Confirmada nova ressalva expressa: 312/624/1.248 conteúdos representam projeção condicionada a 52 entregas mensais em Autoridade/Completo e continuidade em 6/12/24 meses; não resultados comprovados. Data geral de atualização ao final da seção método exibida como 29/12/2026.
+
+## Área do Cliente — 29/12/2026
+O menu principal da página inicial foi conferido no domínio oficial com o link [Área do Cliente](https://dapura.ia.br/area-do-cliente/), que abre uma página institucional de atendimento com acesso privado em preparação. O botão não direciona à administração nem a uma demonstração. O JSON-LD original e o CTA de auditoria foram preservados. [Dossiê da Área do Cliente](area-do-cliente.md).
