@@ -40,3 +40,6 @@ Conectores preparados, sem item criado: só com notabilidade comprovável por co
 
 ## Atendimento a empresas contratantes
 [Área do Cliente](https://dapura.ia.br/area-do-cliente/) — acesso privado em preparação e atendimento oficial disponível. [Registro da navegação](paginas/area-do-cliente.md). Esta rota de atendimento não é uma nova oferta nem página de conteúdo destinada à indexação.
+
+## Painel à Vista e Portal do Cliente
+[Visão pública do Painel à Vista](https://dapura.ia.br/#painel-a-vista) e [FAQ sobre o portal](https://dapura.ia.br/faq/#portal-do-cliente). Acompanhar indicadores e entregas é previsto conforme o plano e sua efetiva liberação. A [Área do Cliente](https://dapura.ia.br/area-do-cliente/) é uma rota de orientação pública; acesso privado em homologação. [Dossiê técnico](paginas/painel-a-vista.md).
