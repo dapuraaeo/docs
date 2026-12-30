@@ -37,3 +37,6 @@ Conectores preparados, sem item criado: só com notabilidade comprovável por co
 
 ## Oferta e navegação atualizadas (29/12/2026)
 [Entregas, finalidades e resultados esperados](paginas/oferta-publicada.md) · [Navegação verificada](paginas/home.md) · [Consistência do Service](https://github.com/dapuraaeo/schema/blob/main/mapeamento/consistencia-oferta.md).
+
+## Atendimento a empresas contratantes
+[Área do Cliente](https://dapura.ia.br/area-do-cliente/) — acesso privado em preparação e atendimento oficial disponível. [Registro da navegação](paginas/area-do-cliente.md). Esta rota de atendimento não é uma nova oferta nem página de conteúdo destinada à indexação.
