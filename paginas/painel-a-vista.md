@@ -1,4 +1,4 @@
-# Painel à Vista da daPura AEO: indicadores de presença em IA e controle de entregas
+# Painel à Vista da daPura AEO: indicadores de AEO e de presença em IA
 
 **O que é?** O Painel à Vista é a visão individual de acompanhamento do serviço daPura AEO, preparada para reunir indicadores de presença da empresa em respostas de inteligência artificial, evolução histórica, evidências das entregas, relatórios e providências pertinentes ao contrato. A interface individual está em homologação; o site apresenta a demonstração visual e a rota oficial de atendimento.
 
@@ -7,6 +7,10 @@
 - Fonte canônica: [Painel à Vista no site oficial](https://dapura.ia.br/#painel-a-vista).
 - Entidade: daPura (Organization) → oferece → daPura AEO (Service) → acompanhamento de evidências e entregas conforme contrato.
 - Estado em 30/12/2026: apresentação pública publicada; acesso privado em homologação. Nenhuma nova oferta ou entidade é criada por esta documentação.
+
+## O que são indicadores de IA e indicadores de AEO?
+
+**Indicadores de IA** é uma expressão ampla que pode designar métricas de modelos, sistemas, processos ou uso da inteligência artificial. No contexto da daPura AEO, falamos especificamente de **indicadores de presença em IA**: medições de visibilidade, nomeações, citações, recomendações e exatidão sobre uma empresa em respostas de IA. Chamamos de **indicadores de AEO** as métricas utilizadas para acompanhar essa presença e o processo de otimização de mecanismos de resposta, sem confundi-las com desempenho técnico do modelo, receita ou ROI. A documentação utiliza as três expressões com esse sentido explícito.
 
 ## Por que medir a indicação de uma empresa nas IAs?
 
