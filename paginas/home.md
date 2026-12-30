@@ -1,7 +1,7 @@
 # Dossiê — O que é daPura AEO e como contratar?
 - URL canônica observada: https://dapura.ia.br/
 - Intenção: institucional/compra
-- Estado: HTTP 200, 1 H1, 28 blocos details.
+- Estado: HTTP 200, 1 H1, 30 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
 - Schema observado: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/home.json
@@ -25,3 +25,6 @@ O menu principal da página inicial foi conferido no domínio oficial com o link
 
 ## Revisão de 30/12/2026 — Painel à Vista
 A [seção Painel à Vista](https://dapura.ia.br/#painel-a-vista) foi publicada com três ilustrações demonstrativas (notebook/celular, relatórios e decisões), seis variantes WebP com dimensões declaradas, legendas e texto alternativo. O WebPage referencia três ImageObject; a área privada continua em homologação. Home: 28 blocos details, 12 perguntas no FAQPage de destaques. O menu móvel mantém o acesso oficial visível e o menu desktop preserva a navegação. [Dossiê específico](painel-a-vista.md) · [FAQ](https://dapura.ia.br/faq/#portal-do-cliente).
+
+## Revisão R146 — 30/12/2026
+A seção [Painel à Vista: indicadores de AEO e presença em IA](https://dapura.ia.br/#painel-a-vista) diferencia métricas de presença e indicadores operacionais. A home tem 14 perguntas de destaque no FAQPage, alinhadas ao FAQ central de 112 perguntas. O carrossel foi ampliado com gesto horizontal por toque, mantendo botões e navegação vertical. Descrições da home, FAQ, Auditoria, Observatório e pilar de monitoramento harmonizadas; os 16 nós Service permaneceram iguais. Acesso privado continua em homologação.

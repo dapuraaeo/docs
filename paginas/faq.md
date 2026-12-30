@@ -1,12 +1,12 @@
 # Dossiê — Quais dúvidas frequentes sobre AEO e a daPura?
 - URL canônica observada: https://dapura.ia.br/faq/
 - Intenção: objecao
-- Estado: HTTP 200, 1 H1, 110 blocos details.
+- Estado: HTTP 200, 1 H1, 112 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
 - Schema observado: BreadcrumbList, FAQPage, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/faq.json
 - Grafos editoriais propostos: G2 G6 G7 (não é comprovação de conteúdo já implementado em todos os canais).
-- Próxima ação: 110 perguntas no HTML e JSON-LD; rever as respostas e fontes nas mudanças.
+- Próxima ação: 112 perguntas no HTML e JSON-LD; rever as respostas e fontes nas mudanças.
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
 Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
@@ -19,3 +19,14 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Revisão de 30/12/2026
 110 perguntas no HTML e FAQPage, com 101 perguntas originais preservadas e nove novas sobre [Portal do Cliente e Painel à Vista](https://dapura.ia.br/faq/#portal-do-cliente). Paridade semântica conferida; estado do acesso privado em homologação e funcionalidades conforme escopo e liberação. A presença da marcação não garante rich results nem citações em IA.
+
+Aprofundamento complementar: [Painel à Vista e interpretação dos indicadores](painel-a-vista.md) e [critérios públicos de medição](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md). Não altera o número de perguntas publicadas no site.
+
+## Segunda revisão de 30/12/2026 — R146
+112 perguntas no FAQ visível e no Schema, preservadas as 110 anteriores (atualizada somente a referência à quantidade). As duas novas unidades distinguem indicadores de IA, indicadores de AEO, presença em IA e medição de recomendações. A home apresenta 14 perguntas de destaque. [FAQ oficial](https://dapura.ia.br/faq/#portal-do-cliente).
+
+### Qual é a diferença entre indicadores de IA e indicadores de AEO?
+Indicadores de IA são um termo amplo, que pode abranger métricas de modelos, sistemas e processos. Indicadores de AEO acompanham a otimização para mecanismos de resposta. Na daPura AEO, os indicadores de presença em IA medem citações, nomeações, recomendações e exatidão sobre a empresa em respostas observadas e comparáveis. Não medem o desempenho técnico geral da IA nem garantem vendas.
+
+### Como medir se a inteligência artificial indica a minha empresa?
+A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura.
