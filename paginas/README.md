@@ -9,3 +9,6 @@ Captura de 28/12/2026: 16 rotas gerais (incluindo Observatório) e 16 pilares. [
 
 ## Revisão de privacidade e termos, 29/12/2026
 As duas páginas legais foram reconferidas: canonical próprio, um H1 cada, cinco blocos de perguntas em [privacidade](privacidade.md) e quatro em [termos de uso](termos-de-uso.md). Os respectivos snapshots foram atualizados conforme a marcação WebPage publicada; não implicam certificação de segurança, conformidade integral ou resultado de indexação.
+
+## Navegação de atendimento — 29/12/2026
+[Área do Cliente](area-do-cliente.md): nova página pública de orientação e acesso futuro ao portal privado. Não integra o conjunto de 32 rotas de conteúdo destinadas à indexação. `noindex` declarado; nenhum dado privado ou credencial. Link da home verificado no domínio oficial.
