@@ -1,9 +1,9 @@
 # Dossiê — O que é daPura AEO e como contratar?
 - URL canônica observada: https://dapura.ia.br/
 - Intenção: institucional/compra
-- Estado: HTTP 200, 1 H1, 26 blocos details.
+- Estado: HTTP 200, 1 H1, 28 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
-- Schema observado: BreadcrumbList, DefinedTermSet, FAQPage, Organization, Service, WebPage, WebSite.
+- Schema observado: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/home.json
 - Grafos editoriais propostos: G2 G6 G7 (não é comprovação de conteúdo já implementado em todos os canais).
 - Próxima ação: Semântica e prova: deixar distinção empresa/serviço e fontes perto de alegações; verificar evidência do case.
@@ -22,3 +22,6 @@ Confirmada nova ressalva expressa: 312/624/1.248 conteúdos representam projeç�
 
 ## Área do Cliente — 29/12/2026
 O menu principal da página inicial foi conferido no domínio oficial com o link [Área do Cliente](https://dapura.ia.br/area-do-cliente/), que abre uma página institucional de atendimento com acesso privado em preparação. O botão não direciona à administração nem a uma demonstração. O JSON-LD original e o CTA de auditoria foram preservados. [Dossiê da Área do Cliente](area-do-cliente.md).
+
+## Revisão de 30/12/2026 — Painel à Vista
+A [seção Painel à Vista](https://dapura.ia.br/#painel-a-vista) foi publicada com três ilustrações demonstrativas (notebook/celular, relatórios e decisões), seis variantes WebP com dimensões declaradas, legendas e texto alternativo. O WebPage referencia três ImageObject; a área privada continua em homologação. Home: 28 blocos details, 12 perguntas no FAQPage de destaques. O menu móvel mantém o acesso oficial visível e o menu desktop preserva a navegação. [Dossiê específico](painel-a-vista.md) · [FAQ](https://dapura.ia.br/faq/#portal-do-cliente).
