@@ -6,7 +6,7 @@
 
 - Fonte canônica: [Painel à Vista no site oficial](https://dapura.ia.br/#painel-a-vista).
 - Entidade: daPura (Organization) → oferece → daPura AEO (Service) → acompanhamento de evidências e entregas conforme contrato.
-- Estado em 30/12/2026: apresentação pública publicada; acesso privado em homologação. Nenhuma nova oferta ou entidade é criada por esta documentação.
+- Estado em 30/12/2026 (R146): apresentação pública publicada; acesso privado em homologação. Nenhuma nova oferta ou entidade é criada por esta documentação.
 
 ## O que são indicadores de IA e indicadores de AEO?
 
@@ -27,6 +27,16 @@ Um indicador de recomendação ajuda a responder: **em quantas respostas válida
 | O que foi entregue e comprovado? | Volume contratado, realizado e evidências verificadas | Rastreabilidade das entregas, sem confundir atividade com resultado |
 
 As métricas podem se sobrepor: uma mesma resposta pode citar, nomear e recomendar. Não somar percentuais como se fossem categorias mutuamente exclusivas. Ver [dicionário e critérios de medição](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md).
+
+## Perguntas publicadas no FAQ oficial
+
+### Qual é a diferença entre indicadores de IA e indicadores de AEO?
+Indicadores de IA são um termo amplo, que pode abranger métricas de modelos, sistemas e processos. Indicadores de AEO acompanham a otimização para mecanismos de resposta. Na daPura AEO, os indicadores de presença em IA medem citações, nomeações, recomendações e exatidão sobre a empresa em respostas observadas e comparáveis. Não medem o desempenho técnico geral da IA nem garantem vendas.
+
+### Como medir se a inteligência artificial indica a minha empresa?
+A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura.
+
+As mesmas respostas estão no [FAQ oficial](https://dapura.ia.br/faq/#portal-do-cliente) e no FAQPage da home (14 destaques) e da página FAQ (112 perguntas), com conteúdo correspondente.
 
 ## Como o acompanhamento foi concebido?
 
