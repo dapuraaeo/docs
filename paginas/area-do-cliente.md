@@ -10,3 +10,6 @@
 
 ## Coerência semântica e limites
 A área do cliente é uma rota de relacionamento, não um produto independente, oferta adicional ou evidência de resultado de AEO. Não requer novos termos, entidade Wikidata, FAQ estruturado ou alteração do grafo de ofertas. Preservados os dados estruturados das páginas existentes. A autenticação, consulta privada e processamento de dados dependem de validação operacional antes da liberação. Não publicar dados de clientes, links autenticados, credenciais, procedimentos internos ou rotas administrativas. A indicação no menu não é uma garantia de ranqueamento.
+
+## Revisão de 30/12/2026
+A rota oficial segue https://dapura.ia.br/area-do-cliente/ (HTTP 200, `X-Robots-Tag: noindex, follow, noarchive`). A navegação foi ampliada nas páginas públicas: link desktop e botão visível em cabeçalho móvel. O acesso privado ainda está em preparação; há orientação de recuperação pelo atendimento oficial, sem confirmação da existência de cadastro e sem coleta de credenciais. O FAQ público passou a explicar o portal e o Painel à Vista; ver [seção oficial](https://dapura.ia.br/#painel-a-vista) e [FAQ](https://dapura.ia.br/faq/#portal-do-cliente). Não se trata de novo produto ou nova entidade.
