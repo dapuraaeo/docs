@@ -12,3 +12,6 @@ As duas páginas legais foram reconferidas: canonical próprio, um H1 cada, cinc
 
 ## Navegação de atendimento — 29/12/2026
 [Área do Cliente](area-do-cliente.md): nova página pública de orientação e acesso futuro ao portal privado. Não integra o conjunto de 32 rotas de conteúdo destinadas à indexação. `noindex` declarado; nenhum dado privado ou credencial. Link da home verificado no domínio oficial.
+
+## Revisão de 30/12/2026
+[Home](home.md), [Painel à Vista](painel-a-vista.md), [FAQ](faq.md) (110 perguntas) e [Área do Cliente](area-do-cliente.md) atualizados, preservados os 16 pilares e as 32 rotas de conteúdo. A área de atendimento não integra o sitemap indexável. Os snapshots refletem a marcação observada da edição oficial R144.
