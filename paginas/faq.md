@@ -19,3 +19,5 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Revisão de 30/12/2026
 110 perguntas no HTML e FAQPage, com 101 perguntas originais preservadas e nove novas sobre [Portal do Cliente e Painel à Vista](https://dapura.ia.br/faq/#portal-do-cliente). Paridade semântica conferida; estado do acesso privado em homologação e funcionalidades conforme escopo e liberação. A presença da marcação não garante rich results nem citações em IA.
+
+Aprofundamento complementar: [Painel à Vista e interpretação dos indicadores](painel-a-vista.md) e [critérios públicos de medição](https://github.com/dapuraaeo/monitoring/blob/main/indicadores-painel.md). Não altera o número de perguntas publicadas no site.
