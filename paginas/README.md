@@ -15,3 +15,6 @@ As duas páginas legais foram reconferidas: canonical próprio, um H1 cada, cinc
 
 ## Revisão de 30/12/2026
 [Home](home.md), [Painel à Vista](painel-a-vista.md), [FAQ](faq.md) (110 perguntas) e [Área do Cliente](area-do-cliente.md) atualizados, preservados os 16 pilares e as 32 rotas de conteúdo. A área de atendimento não integra o sitemap indexável. Os snapshots refletem a marcação observada da edição oficial R144.
+
+## Dossiê aprofundado de gestão e indicação em IA
+O [Painel à Vista](painel-a-vista.md) conecta perguntas de negócio à definição dos indicadores, comparação histórica, evidências das entregas e escopo por plano. A página oficial continua sendo a fonte canônica; acesso privado em homologação.
