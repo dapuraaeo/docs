@@ -60,3 +60,9 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 ## R216 — governança editorial
 
 [Fontes públicas e limites](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216) · [Auditoria de referências](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216). Manual Mestre v2.7: 1.000 temas/lemas históricos preservados, três grafos por tema, 16 grupos e 41 subgrupos com âncoras verificadas; oito controles editoriais. Planejamento privado, não comprova publicação de artigos nem ranking.
+
+## R221 — integração editorial do Blogger
+
+[Arquitetura e evidências do Blogger](canais/blogger.md).
+
+Canal público complementar, mesma entidade institucional e taxonomia de 16 grupos/41 subgrupos; artigos originais, não cópia do site. [Indicadores de IA e AEO](https://dapuraaeo.blogspot.com/#indicadores) referenciam o Painel à Vista oficial. Sem alterações nos QIDs nem promessa de indexação ou resultados.
