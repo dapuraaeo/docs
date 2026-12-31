@@ -1,9 +1,9 @@
 # Dossiê — Como diagnosticar presença em IA?
 - URL canônica observada: https://dapura.ia.br/aeo/auditoria/
 - Intenção: conversao
-- Estado: HTTP 200, 1 H1, 3 blocos details (dois anteriores e uma explicação do tratamento de dados).
+- Estado: fonte R216 comparada; HTTP atual não observado, 1 H1, 3 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
-- Schema observado: BreadcrumbList, Organization, Service, WebPage, WebSite.
+- Schema da fonte R216: BreadcrumbList, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/aeo__auditoria.json
 - Grafos editoriais propostos: G2 G7 G8 (não é comprovação de conteúdo já implementado em todos os canais).
 - Próxima ação: Separar pré-diagnóstico automático, auditoria real e monitoramento; conferir consentimento e conversão sem testar dados em produção.
@@ -32,3 +32,9 @@ O formulário informa a finalidade das notificações e depende da escolha expre
 
 ### Evidências e limites
 Os dois formulários publicados e a navegação foram conferidos; o cálculo foi validado em 256 combinações simuladas e o fluxo de autorização em 408 cenários simulados com 17 perfis (reteste concluído). Simulação não equivale a execução física em cada dispositivo nem prova de entrega de notificações. Não foram criados leads fictícios na produção para esses testes. Dados privados, credenciais e detalhes de integração não integram esta documentação.
+
+## R216 — fonte e escopo
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão.
+
+[Fontes públicas e limites](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216).
