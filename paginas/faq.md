@@ -30,3 +30,6 @@ Indicadores de IA são um termo amplo, que pode abranger métricas de modelos, s
 
 ### Como medir se a inteligência artificial indica a minha empresa?
 A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura.
+
+## Revisão de 30/12/2026 — alinhamento de navegação
+As 112 perguntas do FAQ central e as 14 perguntas de destaque da home foram preservadas. A seção Painel à Vista continua em https://dapura.ia.br/#painel-a-vista, agora após os fatos oficiais. O [diagnóstico instantâneo](https://dapura.ia.br/aeo/auditoria/#audit-form) oferece índice indicativo de prontidão pelas respostas declaradas do usuário, não taxa de recomendação real. [Dossiê atualizado](aeo__auditoria.md). Nenhuma FAQ foi inventada para representar a alteração de design.

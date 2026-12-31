@@ -43,3 +43,6 @@ Conectores preparados, sem item criado: só com notabilidade comprovável por co
 
 ## Painel à Vista e Portal do Cliente
 [Visão pública do Painel à Vista](https://dapura.ia.br/#painel-a-vista) e [FAQ sobre o portal](https://dapura.ia.br/faq/#portal-do-cliente). Acompanhar indicadores e entregas é previsto conforme o plano e sua efetiva liberação. A [Área do Cliente](https://dapura.ia.br/area-do-cliente/) é uma rota de orientação pública; acesso privado em homologação. [Dossiê técnico](paginas/painel-a-vista.md).
+
+## Atualização de 30/12/2026 — diagnóstico, canais e navegação
+[Diagnóstico instantâneo](paginas/aeo__auditoria.md): sete critérios, quatro dimensões de prontidão e prioridades de verificação, com autorização nativa de notificações conforme suporte e escolha do usuário. [Blogger oficial](https://dapuraaeo.blogspot.com/) integrado aos perfis da organização. [Painel à Vista](paginas/painel-a-vista.md) reposicionado na home, após os fatos oficiais e antes do glossário. Não altera a oferta nem o acesso privado em homologação. Os arquivos ZIP históricos permanecem registros das respectivas versões; as páginas e snapshots correntes são a referência atual.

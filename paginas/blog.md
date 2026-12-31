@@ -13,3 +13,6 @@ Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva 
 
 ## Biblioteca verificada
 16 páginas-pilar substantivas, cada uma com 3 FAQs e fontes declaradas. Índice: https://github.com/dapuraaeo/blog/blob/main/pilares/README.md. Não confundir as 16 páginas com os 1.000 conteúdos planejados.
+
+## Canal oficial complementar — 30/12/2026
+[Blogger daPura AEO](https://dapuraaeo.blogspot.com/) foi criado e ligado aos perfis do site. O canal editorial complementar não substitui o blog institucional, nem constitui por si só nova evidência de autoridade ou indexação. Artigos só devem ser identificados como publicados após verificação de suas URLs reais.
