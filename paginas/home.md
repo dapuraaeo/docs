@@ -1,9 +1,9 @@
 # Dossiê — O que é daPura AEO e como contratar?
 - URL canônica observada: https://dapura.ia.br/
 - Intenção: institucional/compra
-- Estado: fonte R215 comparada; HTTP atual não observado, 1 H1, 31 blocos details.
+- Estado: fonte R216 comparada; HTTP atual não observado, 1 H1, 31 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
-- Schema da fonte R215: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
+- Schema da fonte R216: BreadcrumbList, DefinedTermSet, ImageObject, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/home.json
 - Grafos editoriais propostos: G2 G6 G7 (não é comprovação de conteúdo já implementado em todos os canais).
 - Próxima ação: Semântica e prova: deixar distinção empresa/serviço e fontes perto de alegações; verificar evidência do case.
@@ -41,3 +41,13 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R216 — fonte e escopo
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão.
+
+[Fontes públicas e limites](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216).
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result.
+
+Menu principal prioriza [**Calculadora**](https://dapura.ia.br/#calculadora-retorno) na âncora oficial; Observatório continua publicado, acessível por ligações editoriais. Estimativa de calculadora somente mediante entrada válida; direcionamento para [Planos](https://dapura.ia.br/aeo/precos/). A estimativa não é proposta vinculante nem promessa de resultados.

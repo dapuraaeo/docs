@@ -1,0 +1,22 @@
+id,fonte,url,status
+pew,"Pew Research Center, 68.879 buscas, EUA, março de 2025",https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/,PRIMARIA_CONFERIDA
+seer,"Seer Interactive, 3.119 consultas e 42 organizações, jun/2024 a set/2025",https://seerinteractive.com/insights/aio-impact-on-google-ctr-september-2025-update,PRIMARIA_CONFERIDA
+seer26,"Seer Interactive, atualização de 2026",https://seerinteractive.com/insights/aio-impact-on-google-ctr-2026-update,PRIMARIA_CONFERIDA
+bain,Bain–Dynata: 1.117 consumidores (dez/2024; publicação em 2025),https://www.bain.com/insights/goodbye-clicks-hello-ai-zero-click-search-redefines-marketing/,PRIMARIA_CONFERIDA
+cetic,"TIC Domicílios 2025, Cetic.br/CGI.br",https://www.cetic.br/pt/noticia/50-milhoes-de-brasileiros-ja-usam-ia-mas-potenciais-beneficios-continuam-limitados-as-camadas-de-maior-renda-e-escolaridade/,PRIMARIA_CONFERIDA
+ceticm1,Tabela M1 · usuários de Internet que usaram IA generativa,https://www.cetic.br/pt/tics/domicilios/2025/individuos/M1/expandido/,PRIMARIA_CONFERIDA
+google,Google Search Central — guia de otimização para recursos generativos,https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=pt-BR,PRIMARIA_CONFERIDA
+bing,Bing Webmaster Guidelines,https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a,PRIMARIA_CONFERIDA
+indexnow,IndexNow — documentação Bing,https://www.bing.com/indexnow/getstarted,PRIMARIA_CONFERIDA
+openai,OpenAI,https://developers.openai.com/api/docs/bots,PRIMARIA_CONFERIDA
+anthropic,Anthropic,https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler,PRIMARIA_CONFERIDA
+perplexity,Perplexity,https://docs.perplexity.ai/docs/resources/perplexity-crawlers,PRIMARIA_CONFERIDA
+meta,Meta,https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers,PRIMARIA_CONFERIDA
+gsc,Google Search Console — relatórios de IA generativa,https://developers.google.com/search/blog/2026/12/search-generative-ai-insights?hl=pt-br,PRIMARIA_CONFERIDA
+bingai,Bing Webmaster Tools — AI Performance,https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/,PRIMARIA_CONFERIDA
+geo,Aggarwal et al. — avaliação experimental de GEO,https://arxiv.org/abs/2311.09735,PRIMARIA_CONFERIDA
+verif,Liu et al. — verificabilidade de respostas generativas,https://aclanthology.org/2023.findings-emnlp.467/,PRIMARIA_CONFERIDA
+nist,NIST AI 600-1 — perfil de riscos de IA generativa,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf,PRIMARIA_CONFERIDA
+faqchange,Google — retirada do resultado avançado de FAQ em 7/5/2026,https://developers.google.com/search/updates,PRIMARIA_CONFERIDA
+schemafaq,Schema.org — FAQPage,https://schema.org/FAQPage,PRIMARIA_CONFERIDA
+inpi-dapura,"INPI, consulta pública da marca mista daPura, processo 938159682; RPI 2917 e 2920",https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=6101285,PRIMARIA_CONFERIDA_REGISTRO_EM_VIGOR

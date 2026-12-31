@@ -56,3 +56,7 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R216 — governança editorial
+
+[Fontes públicas e limites](https://github.com/dapuraaeo/docs/tree/main/paginas/evidencias-r216) · [Auditoria de referências](https://github.com/dapuraaeo/semantica/tree/main/wikidata/auditoria-r216). Manual Mestre v2.7: 1.000 temas/lemas históricos preservados, três grafos por tema, 16 grupos e 41 subgrupos com âncoras verificadas; oito controles editoriais. Planejamento privado, não comprova publicação de artigos nem ranking.
