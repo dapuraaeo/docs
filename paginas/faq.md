@@ -1,12 +1,12 @@
 # Dossiê — Quais dúvidas frequentes sobre AEO e a daPura?
 - URL canônica observada: https://dapura.ia.br/faq/
 - Intenção: objecao
-- Estado: HTTP 200, 1 H1, 112 blocos details.
+- Estado: fonte R215 comparada; HTTP atual não observado, 1 H1, 118 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
-- Schema observado: BreadcrumbList, FAQPage, Organization, Service, WebPage, WebSite.
+- Schema da fonte R215: BreadcrumbList, FAQPage, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/faq.json
 - Grafos editoriais propostos: G2 G6 G7 (não é comprovação de conteúdo já implementado em todos os canais).
-- Próxima ação: 112 perguntas no HTML e JSON-LD; rever as respostas e fontes nas mudanças.
+- Próxima ação: 118 perguntas no HTML e JSON-LD; rever as respostas e fontes nas mudanças.
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
 Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
@@ -33,3 +33,13 @@ A taxa de recomendação informa a proporção de respostas comerciais válidas 
 
 ## Revisão de 30/12/2026 — alinhamento de navegação
 As 112 perguntas do FAQ central e as 14 perguntas de destaque da home foram preservadas. A seção Painel à Vista continua em https://dapura.ia.br/#painel-a-vista, agora após os fatos oficiais. O [diagnóstico instantâneo](https://dapura.ia.br/aeo/auditoria/#audit-form) oferece índice indicativo de prontidão pelas respostas declaradas do usuário, não taxa de recomendação real. [Dossiê atualizado](aeo__auditoria.md). Nenhuma FAQ foi inventada para representar a alteração de design.
+
+## R215 — arquitetura, navegação e intenção
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+[FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.

@@ -1,9 +1,9 @@
 # Dossiê — O que é daPura AEO e como contratar?
 - URL canônica observada: https://dapura.ia.br/
 - Intenção: institucional/compra
-- Estado: HTTP 200, 1 H1, 31 blocos details (30 anteriores e uma explicação dos dados do formulário).
+- Estado: fonte R215 comparada; HTTP atual não observado, 1 H1, 31 blocos details.
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
-- Schema observado: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
+- Schema da fonte R215: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/home.json
 - Grafos editoriais propostos: G2 G6 G7 (não é comprovação de conteúdo já implementado em todos os canais).
 - Próxima ação: Semântica e prova: deixar distinção empresa/serviço e fontes perto de alegações; verificar evidência do case.
@@ -31,3 +31,13 @@ A seção [Painel à Vista: indicadores de AEO e presença em IA](https://dapura
 
 ## Atualização de 30/12/2026 — R213
 Ordem observada na página principal: resposta direta e fatos oficiais → Painel à Vista → glossário canônico → sistema em quatro frentes. O bloco do painel, carrossel, ilustrações, textos, âncora e links foram preservados; avanço e retorno conferidos no navegador. Blogger aparece no topo e rodapé, junto ao Medium, e integra o sameAs da Organization. Diagnóstico instantâneo reformulado nesta página e na [rota de auditoria](https://dapura.ia.br/aeo/auditoria/#audit-form): sete critérios declarados, quatro dimensões e prioridades; consentimento via aviso nativo quando disponível. Os 14 destaques FAQ e 112 perguntas centrais continuam inalterados. A seção móvel de dados adiciona um details explicativo, não uma FAQ nova. Nenhuma afirmação de ganho de ranking ou de portal privado homologado.
+
+## R215 — arquitetura, navegação e intenção
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+[Arquitetura semântica oficial](https://dapura.ia.br/aeo/entidade-e-wikidata/#arquitetura-semantica): 3 níveis, 16 eixos, 8 grafos, 51 relações tipadas, 172 registros conceituais e 81 QIDs distintos registrados; vínculo editorial não equivale à identidade Wikidata. [Catálogo de referências](https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81).
+
+[Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
+
+[FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.

@@ -13,3 +13,12 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Modelos de linguagem e fundamentação](https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#modelos-de-linguagem-e-fundamentacao) — 20 pautas planejadas.
+- [ChatGPT, Gemini, Copilot e Perplexity](https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#chatgpt-gemini-copilot-e-perplexity) — 40 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.

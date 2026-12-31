@@ -13,3 +13,14 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Schema.org, JSON-LD e dados estruturados](https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#schema-org-json-ld-e-dados-estruturados) — 30 pautas planejadas.
+- [Entidade, serviço, site e sameAs](https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#entidade-servico-site-e-sameas) — 30 pautas planejadas.
+- [Metadados, FAQ e navegação estruturada](https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#metadados-faq-e-navegacao-estruturada) — 20 pautas planejadas.
+- [llms.txt e formatos de referência](https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#llms-txt-e-formatos-de-referencia) — 10 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.
