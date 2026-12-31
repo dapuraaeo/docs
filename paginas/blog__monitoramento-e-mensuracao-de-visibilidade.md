@@ -13,3 +13,13 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Diagnóstico, auditoria e monitoramento de marca](https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#diagnostico-auditoria-e-monitoramento-de-marca) — 30 pautas planejadas.
+- [Métricas de visibilidade, cliques e citações](https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#metricas-de-visibilidade-cliques-e-citacoes) — 40 pautas planejadas.
+- [Search Console e Bing Webmaster Tools](https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#search-console-e-bing-webmaster-tools) — 20 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.

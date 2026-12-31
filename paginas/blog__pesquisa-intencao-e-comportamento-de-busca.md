@@ -13,3 +13,12 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Intenção, jornada e palavras-chave](https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#intencao-jornada-e-palavras-chave) — 30 pautas planejadas.
+- [Busca semântica e comportamento sem clique](https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#busca-semantica-e-comportamento-sem-clique) — 20 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.

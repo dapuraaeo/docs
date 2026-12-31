@@ -13,3 +13,14 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Arquitetura, agrupamento e interligação](https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#arquitetura-agrupamento-e-interligacao) — 40 pautas planejadas.
+- [Unidades de resposta, FAQ e blog técnico](https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#unidades-de-resposta-faq-e-blog-tecnico) — 30 pautas planejadas.
+- [Estratégia, implantação e governança editorial](https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#estrategia-implantacao-e-governanca-editorial) — 30 pautas planejadas.
+- [Distribuição e comunidades digitais](https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#distribuicao-e-comunidades-digitais) — 30 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.

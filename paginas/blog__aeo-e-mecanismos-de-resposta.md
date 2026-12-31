@@ -13,3 +13,12 @@
 - A FAQ local corresponde aos três pares pergunta/resposta do JSON-LD. Não é um BlogPosting.
 
 Revisão: 28/12/2026. Indexação, canonical escolhido pelos motores e desempenho não foram verificados.
+
+## Subgrupos R215
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho.
+
+- [Fundamentos e mecanismos de resposta](https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#fundamentos-e-mecanismos-de-resposta) — 20 pautas planejadas.
+- [Snippets e busca conversacional](https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#snippets-e-busca-conversacional) — 20 pautas planejadas.
+
+[Mapa único de subgrupos](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv). As três FAQs locais foram preservadas.
