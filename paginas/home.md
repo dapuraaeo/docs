@@ -1,7 +1,7 @@
 # Dossiê — O que é daPura AEO e como contratar?
 - URL canônica observada: https://dapura.ia.br/
 - Intenção: institucional/compra
-- Estado: HTTP 200, 1 H1, 30 blocos details.
+- Estado: HTTP 200, 1 H1, 31 blocos details (30 anteriores e uma explicação dos dados do formulário).
 - Diretivas HTML: index, follow, max-image-preview:large, max-snippet:-1
 - Schema observado: BreadcrumbList, DefinedTermSet, FAQPage, ImageObject, Organization, Service, WebPage, WebSite.
 - Evidência: https://github.com/dapuraaeo/schema/blob/main/snapshots/home.json
@@ -28,3 +28,6 @@ A [seção Painel à Vista](https://dapura.ia.br/#painel-a-vista) foi publicada 
 
 ## Revisão R146 — 30/12/2026
 A seção [Painel à Vista: indicadores de AEO e presença em IA](https://dapura.ia.br/#painel-a-vista) diferencia métricas de presença e indicadores operacionais. A home tem 14 perguntas de destaque no FAQPage, alinhadas ao FAQ central de 112 perguntas. O carrossel foi ampliado com gesto horizontal por toque, mantendo botões e navegação vertical. Descrições da home, FAQ, Auditoria, Observatório e pilar de monitoramento harmonizadas; os 16 nós Service permaneceram iguais. Acesso privado continua em homologação.
+
+## Atualização de 30/12/2026 — R213
+Ordem observada na página principal: resposta direta e fatos oficiais → Painel à Vista → glossário canônico → sistema em quatro frentes. O bloco do painel, carrossel, ilustrações, textos, âncora e links foram preservados; avanço e retorno conferidos no navegador. Blogger aparece no topo e rodapé, junto ao Medium, e integra o sameAs da Organization. Diagnóstico instantâneo reformulado nesta página e na [rota de auditoria](https://dapura.ia.br/aeo/auditoria/#audit-form): sete critérios declarados, quatro dimensões e prioridades; consentimento via aviso nativo quando disponível. Os 14 destaques FAQ e 112 perguntas centrais continuam inalterados. A seção móvel de dados adiciona um details explicativo, não uma FAQ nova. Nenhuma afirmação de ganho de ranking ou de portal privado homologado.
