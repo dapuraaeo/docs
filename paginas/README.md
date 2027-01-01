@@ -1,4 +1,9 @@
-# Dossiês das 32 páginas publicadas
+# Dossiês das páginas públicas da daPura
+
+## Estado vigente R268: 34 páginas canônicas
+
+[Inventário atualizado](inventario.csv) · [Mapa interativo: dossiê](mapa-aeo.md) · [Abrangência: dossiê](abrangencia.md) · [Blogger R267](../canais/blogger.md). Os 32 registros abaixo são históricos; a estrutura publicada R266 inclui duas novas URLs. HTTP e indexação individual não são inferidos da fonte de release.
+
 Captura de 28/12/2026: 16 rotas gerais (incluindo Observatório) e 16 pilares. [Inventário](inventario.csv) registra URL, intenção, HTTP, canonical declarado, H1, FAQ, tipos Schema, snapshot e estado de indexação. [Biblioteca temática](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Site é canônico; este acervo não implanta páginas.
 
 ## Revisão de 29/12/2026

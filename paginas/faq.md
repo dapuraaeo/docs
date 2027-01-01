@@ -47,3 +47,6 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 ## R216 — coerência do FAQ
 
 Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result.
+
+## R268 — FAQ central vigente
+O [FAQ da daPura](https://dapura.ia.br/faq/) contém 124 perguntas estruturadas, seis a mais que R216, incluindo busca nas IAs/Google, conversão em vendas, mapa interativo e abrangência. As 18 perguntas editoriais do [Blogger](https://dapuraaeo.blogspot.com/#faq) são complementares, não incorporadas à contagem central. Snapshot e modelo JSON-LD sincronizados; não comprova rich result ou indexação.

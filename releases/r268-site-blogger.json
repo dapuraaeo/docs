@@ -1,0 +1,69 @@
+{
+  "versao_documental": "R268",
+  "data": "2027-01-01",
+  "site": {
+    "release": "R266",
+    "url": "https://dapura.ia.br/",
+    "mapa": "https://dapura.ia.br/mapa-aeo/",
+    "abrangencia": "https://dapura.ia.br/abrangencia/",
+    "faq": "https://dapura.ia.br/faq/",
+    "sitemap": "https://dapura.ia.br/sitemap.xml",
+    "paginas_canonicas": 34,
+    "faq_central": 124,
+    "faq_pilares": 48,
+    "grupos": 16,
+    "subgrupos": 41,
+    "territorio": {
+      "ufs": 27,
+      "ddds": 67,
+      "localidades_catalogadas": 5571,
+      "modalidade": "remoto"
+    },
+    "marca": {
+      "INPI": "938159682",
+      "url": "https://busca.inpi.gov.br/pePI/servlet/MarcasServletController?Action=detail&CodPedido=6101285"
+    }
+  },
+  "blogger": {
+    "release": "R267",
+    "url": "https://dapuraaeo.blogspot.com/",
+    "mapa": "https://dapuraaeo.blogspot.com/#mapa-estrategico",
+    "indicadores": "https://dapuraaeo.blogspot.com/#indicadores",
+    "temas": "https://dapuraaeo.blogspot.com/#topicos",
+    "faq": "https://dapuraaeo.blogspot.com/#faq",
+    "faq_editorial": 18,
+    "grupos": 16,
+    "subgrupos": 41,
+    "artigos_verificados": 1,
+    "sitemap": "https://dapuraaeo.blogspot.com/sitemap.xml",
+    "relacoes_registradas": 59
+  },
+  "catalogo_semantico": {
+    "conceitos": 172,
+    "qids_distintos": 81,
+    "eixos": 16,
+    "grafos": 8,
+    "relacoes_tipadas": 51,
+    "ligacoes_editoriais_historicas": 48,
+    "temas_lemas_planejados": 1000,
+    "manual": "v2.8"
+  },
+  "mapa_publico_documental": {
+    "pontos": 1394,
+    "conexoes": 5075,
+    "escopo": "representação pública da arquitetura documental operacional; não ontologia Wikidata, nem métrica de desempenho"
+  },
+  "validacao": {
+    "snapshots": 34,
+    "taxonomia_ancoras": 41,
+    "schema_faq_central": 124,
+    "schema_faq_blogger": 18,
+    "teste_movel_blogger": "prévia nativa smartphone, sem teste em todos os aparelhos físicos",
+    "indexacao": "não comprovada"
+  },
+  "limites": [
+    "Sem entidade ou QID da marca no Wikidata. Q155 refere-se ao país Brasil.",
+    "Sem arquivos de operação, matriz privada, credenciais, prompts proprietários e dados de clientes.",
+    "Não equivale a ranking, citação, recomendação, faturamento ou resultado medido."
+  ]
+}

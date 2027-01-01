@@ -51,3 +51,6 @@ Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão.
 Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result.
 
 Menu principal prioriza [**Calculadora**](https://dapura.ia.br/#calculadora-retorno) na âncora oficial; Observatório continua publicado, acessível por ligações editoriais. Estimativa de calculadora somente mediante entrada válida; direcionamento para [Planos](https://dapura.ia.br/aeo/precos/). A estimativa não é proposta vinculante nem promessa de resultados.
+
+## R266 — estado atual (01/01/2027)
+Menu móvel corrigido: Blog com 16 grupos/41 subgrupos, busca; mapa estratégico e definição do sistema no menu. Mapa com fundo transparente, controles de zoom e modo exclusivo, e FAQ/abrangência integrados. [Mapa](mapa-aeo.md), [Abrangência](abrangencia.md), [inventário](inventario.csv). O [Blogger R267](../canais/blogger.md) tem conteúdo original e caminhos complementares.

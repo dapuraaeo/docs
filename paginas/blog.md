@@ -26,3 +26,6 @@ R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alteraçõe
 [Biblioteca temática](https://dapura.ia.br/blog/): 16 grupos (pilares), 41 subgrupos com âncoras próprias e 1.000 temas/lemas planejados, não artigos publicados. O [mapa único de subgrupos e exemplos de intenção](https://github.com/dapuraaeo/blog/blob/main/pilares/subgrupos.csv) organiza consultas de clientes como hipóteses editoriais, não volumes medidos.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R268 — navegação temática
+O site R266 conserva 16 grupos e 41 subgrupos, busca temática e menu responsivo. O Blogger R267 conserva a mesma classificação e acrescenta filtro funcional. [Taxonomia cruzada](https://github.com/dapuraaeo/blog/blob/main/blogger/taxonomia.csv): 41 destinos conferidos contra a release do site, sem declarar equivalências ontológicas. Conteúdos originais por canal, Manual Mestre v2.8 preservado.

@@ -10,3 +10,6 @@
 - Verificação ainda necessária: indexação real, canonical escolhido pelo motor, desempenho e fontes/rotas conforme escopo. Não atribuir resultado de IA a este dossiê.
 
 Revisão: 28/12/2026. A página oficial é a fonte canônica, o GitHub conserva evidências e procedimento.
+
+## R268 — revisão de abrangência
+O nó Organization e o Service publicados adotam Country Brasil/Q155, preservando IDs, nome e escopo. [Abrangência nacional](abrangencia.md) apresenta atendimento remoto nas 27 UFs. Q155 não identifica a empresa.

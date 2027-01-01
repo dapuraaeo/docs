@@ -1,5 +1,8 @@
 # Arquitetura editorial — Blogger
 
+## R267 — estado vigente
+Versão publicada e observada em 01/01/2027: 16 grupos/41 subgrupos com filtro funcional, 18 FAQs visíveis e estruturadas, menu Mapa estratégico, 172/81/8/51 referências semânticas e 1.394/5.075 pontos/conexões do mapa público (camadas diferentes). [CTA](https://dapuraaeo.blogspot.com/#mapa-estrategico) leva à operação interativa exclusivamente no oficial; [abrangência](https://dapura.ia.br/abrangencia/) centraliza localidades. Conferidos três criativos, logo, WhatsApp, sitemap nativo, artigo inaugural e canonical, filtro e prévia smartphone sem overflow horizontal. A lista de 13 perguntas abaixo é histórica.
+
 A biblioteca [https://dapuraaeo.blogspot.com/](https://dapuraaeo.blogspot.com/) foi publicada em 31/12/2026. Ela apresenta artigos originais e temas em uma interface responsiva. A entidade institucional permanece [https://dapura.ia.br/](https://dapura.ia.br/), com identidade, serviços, preços, FAQ, diagnóstico e atendimento. O canal não replica páginas institucionais integralmente. 
 
 ## Rede de documentação
